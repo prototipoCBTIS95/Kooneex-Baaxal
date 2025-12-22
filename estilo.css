@@ -1,3 +1,12 @@
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 /* Estilo general del cuerpo */
 body {
     font-family: 'Century Gothic', sans-serif;
@@ -6,6 +15,20 @@ body {
     padding: 0;
     background-color: #A3C1DA;
     line-height: 1.6;
+}
+
+.container,
+.informacion,
+.informacion2,
+.informacion3,
+.informacion4,
+.informacion5,
+.informacion6,
+.informacion7,
+.informacion8 {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
 }
 
 /* Encabezado */
@@ -506,3 +529,46 @@ p {
   width: 25%;
 }
 
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-niveles,
+.tabla-educativa,
+.tabla-dificultades,
+.tabla-tea {
+  display: block;
+  overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 16px;
+  }
+
+  h1 { font-size: 22px; }
+  h2 { font-size: 18px; }
+  h3 { font-size: 16px; }
+
+  p, li {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .img-container-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .boton {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .imagen-ajustada,
+  .imagen-reducida {
+    max-width: 100%;
+  }
+}
