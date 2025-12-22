@@ -19,7 +19,9 @@ body {
     margin: 0;
     padding: 0;
     background-color: white;
-    
+    width: 100%;
+    text-align: center;
+    display: block;
 }
 
 
@@ -117,4 +119,56 @@ button:hover {
 #resultado p {
     font-size: 16px;
     color: #333;
+}
+
+.botones {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.boton {
+    background-color: #87CEEB; /* Azul cielo */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+.boton:hover {
+    background-color: #4682B4; /* Azul más oscuro al pasar el ratón */
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+/* Celulares */
+@media (max-width: 768px) {
+
+    .img-container-wrapper {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .container1,
+    .container2,
+    .container3,
+    .container4 {
+        width: 95%;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    label {
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+    }
 }
