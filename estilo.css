@@ -1,3 +1,8 @@
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -570,5 +575,55 @@ table {
   .imagen-ajustada,
   .imagen-reducida {
     max-width: 100%;
+  }
+}
+
+@media (max-width: 900px) and (orientation: landscape) {
+
+  body {
+    font-size: 14px;
+  }
+
+  /* Contenedores */
+  .container,
+  .informacion,
+  .informacion2,
+  .informacion3,
+  .informacion4,
+  .informacion5,
+  .informacion6,
+  .informacion7,
+  .informacion8 {
+    width: 95%;
+    padding: 20px;
+  }
+
+  /* Textos */
+  p, li {
+    font-size: 13px;
+  }
+
+  h1 { font-size: 20px; }
+  h2 { font-size: 17px; }
+  h3 { font-size: 15px; }
+
+  /* Imágenes */
+  img,
+  .imagen-ajustada,
+  .imagen-reducida {
+    max-width: 100%;
+  }
+
+  /* Tablas */
+  table {
+    width: 100%;
+  }
+
+  .tabla-niveles,
+  .tabla-educativa,
+  .tabla-dificultades,
+  .tabla-tea {
+    display: block;
+    overflow-x: auto;
   }
 }
