@@ -49,24 +49,28 @@ body {
     text-align: center;
 }
 
-/* ---------- CONTENEDORES DE SECCIONES ---------- */
-.container1,
-.container2,
-.container3,
-.container4 {
+/* ---------- CONTENEDOR PRINCIPAL ---------- */
+.container1 {
+    background-color: rgb(250, 210, 163);
     width: 80%;
     max-width: 1200px;
     margin: 40px auto;
     padding: 40px;
     border-radius: 8px;
-}
-
-/* Colores individuales */
-.container1 {
-    background-color: rgb(250, 210, 163);
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
+/* ---------- CONTENEDORES INTERNOS (SECCIONES) ---------- */
+.container2,
+.container3,
+.container4 {
+    width: 100%;          /* 🔥 encajan con el borde salmón */
+    margin: 40px 0;       /* sin desplazamiento lateral */
+    padding: 40px;
+    border-radius: 8px;
+}
+
+/* Colores */
 .container2 {
     background-color: rgb(255, 194, 113);
 }
@@ -156,8 +160,6 @@ button:hover {
 }
 
 /* ---------- RESPONSIVE ---------- */
-
-/* Celulares y tablets */
 @media (max-width: 768px) {
 
     .img-container-wrapper {
@@ -165,12 +167,16 @@ button:hover {
         gap: 10px;
     }
 
-    .container1,
+    .container1 {
+        width: 95%;
+        padding: 20px;
+    }
+
     .container2,
     .container3,
     .container4 {
-        width: 95%;
-        margin: 20px auto;
+        width: 100%;
+        margin: 20px 0;
         padding: 20px;
     }
 
