@@ -184,7 +184,7 @@ header h1 {
 }
 
 /* Información */
-.informacion, .informacion2, .informacion3, .informacion4, .informacion5, .informacion7 {
+.informacion, .informacion2, .informacion3, .informacion4, .informacion5, .informacion7, .informacion8 {
     background: white;
     color: black;
     padding: 40px;
@@ -206,7 +206,7 @@ header h1 {
 }
 
 /* Información */
-.informacion8 {
+.informacion9 {
     background: white;
     color: black;
     padding: 20px;
@@ -626,4 +626,114 @@ table {
     display: block;
     overflow-x: auto;
   }
+}
+/* Nueva Tabla Independiente para Sordera con Columna Azul Pastel */
+.tabla-sordera {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-family: 'Century Gothic', sans-serif;
+  background-color: #ffffff; /* Fondo blanco base para las celdas */
+  display: block;
+  overflow-x: auto;
+}
+
+.tabla-sordera th {
+  background-color: #004aad; /* Azul oscuro para el encabezado */
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+  padding: 12px;
+  border: 1px solid #000000;
+}
+
+.tabla-sordera td {
+  padding: 12px;
+  border: 1px solid #000000;
+  text-align: left;
+  vertical-align: middle;
+  background-color: #ffffff; /* Asegura fondo blanco en celdas normales */
+}
+
+/* Modificación: Color Azul Pastel solo para la primera columna */
+.tabla-sordera tbody td:nth-child(1) {
+  background-color: #0070c0; /* Azul pastel */
+  font-weight: bold;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Anchos específicos para las columnas */
+.tabla-sordera td:nth-child(1) { width: 15%; }
+.tabla-sordera td:nth-child(2) { width: 15%; }
+.tabla-sordera td:nth-child(3) { width: 45%; }
+.tabla-sordera td:nth-child(4) { width: 25%; }
+
+mark {
+  background-color: #93c5fd; /* azul pastel */
+  color: #000000;           /* texto oscuro para buen contraste */
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+/* Tabla de Mitos y Realidades con Colores Contrastantes */
+.tabla-mitos {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-family: 'Century Gothic', sans-serif;
+  background-color: #ffffff;
+  display: block;
+  overflow-x: auto;
+}
+
+.tabla-mitos th {
+  background-color: #004aad; /* Azul oscuro formal */
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+  padding: 12px;
+  border: 1px solid #000000;
+}
+
+.tabla-mitos td {
+  padding: 15px;
+  border: 1px solid #000000;
+  vertical-align: middle;
+  line-height: 1.5;
+}
+
+/* Columna de Mitos: Fondo rosa pastel */
+.tabla-mitos tbody td:nth-child(1) {
+  background-color: #ffe6e6; 
+  width: 35%;
+  font-weight: bold;
+  color: #b30000; /* Texto en rojo oscuro para indicar "error" o "mito" */
+  text-align: center;
+}
+
+/* Columna de Realidades: Fondo blanco */
+.tabla-mitos tbody td:nth-child(2) {
+  background-color: #E3F2FD;
+  width: 65%;
+  text-align: left;
+}
+
+.lista {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.lista li {
+    background-color: #ffffff;
+    margin-bottom: 15px;
+    padding: 20px;
+    border-left: 8px solid #004aad; /* Azul oscuro institucional */
+    border-top: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 17px;
 }
